@@ -54,7 +54,7 @@ flowchart TB
 
 ## Tech stack
 
-Jellyfin is accessed through the private Tailscale tailnet, as reported by the owner. The exact access route is not yet documented; the diagram does not imply that Tailscale is installed directly on the Jellyfin host.
+I reach Jellyfin privately over Tailscale. The diagram doesn't show the exact route, and it doesn't mean Tailscale runs on the Jellyfin host itself.
 
 | Layer | What | Why |
 |---|---|---|
@@ -81,7 +81,3 @@ This is a living environment, not a frozen snapshot — day-to-day operations (V
 - DNS-01 challenges solve a real problem HTTP-01 doesn't: getting valid TLS certs for services that are never meant to be reachable from the public Internet at all.
 - An overlay network (Tailscale) removes an entire class of router port-forwarding mistakes — there's no public attack surface to misconfigure in the first place.
 - Monitoring is worth building before something breaks, not after. The n8n health-check workflow has caught service outages before I'd have noticed them myself.
-
-## Screenshots
-
-*(placeholder — add Proxmox dashboard and n8n workflow screenshots here)*

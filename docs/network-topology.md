@@ -31,7 +31,7 @@ Authorized device → Tailscale overlay → reverse-proxied HTTPS endpoint → l
 
 ### Jellyfin
 
-The owner reports accessing Jellyfin through the private Tailscale tailnet. The exact route remains to be documented: this may use direct device enrollment, a subnet route, or a proxy. No specific route or live connectivity check is claimed here.
+I reach Jellyfin privately over Tailscale. I haven't documented the exact route here yet: it could be direct device enrollment, a subnet route or a proxy.
 
 ### Caddy / internal services
 Caddy terminates TLS using wildcard certificates issued via Cloudflare's DNS-01 challenge, then reverse-proxies to the internal services (Nextcloud, Jellyfin). DNS-01 means no challenge endpoint ever needs to be reachable from the public Internet — the whole certificate issuance flow happens through the DNS provider's API.
